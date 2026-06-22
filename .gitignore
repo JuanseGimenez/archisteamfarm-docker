@@ -1,0 +1,9 @@
+# Secretos y datos reales — NUNCA subir
+.env
+.claude/
+
+# Contenido de config/: ignorar todo lo real (credenciales y sesiones de Steam)
+# pero versionar las plantillas .example y el IPC.config (no tienen secretos)
+config/*
+!config/*.example
+!config/IPC.config

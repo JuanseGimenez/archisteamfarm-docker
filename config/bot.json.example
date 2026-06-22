@@ -1,0 +1,6 @@
+{
+  "Enabled": true,
+  "SteamLogin": "TU_USUARIO_DE_STEAM",
+  "SteamPassword": "TU_CONTRASENA_CIFRADA_AES",
+  "PasswordFormat": 1
+}
